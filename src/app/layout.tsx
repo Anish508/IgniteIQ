@@ -35,6 +35,10 @@ export const metadata: Metadata = {
     "Concept Based Learning",
   ],
   authors: [{ name: businessData.name }],
+  icons: {
+    icon: "/images/ignite_iq_logo.png",
+    apple: "/images/ignite_iq_logo.png",
+  },
   metadataBase: new URL("https://igniteiq.in"),
   openGraph: {
     title: `${businessData.name} - Unlock Your Potential`,

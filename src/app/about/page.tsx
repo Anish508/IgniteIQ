@@ -44,6 +44,16 @@ export default function AboutPage() {
             </div>
 
             <div className="bg-surface-container-lowest p-8 rounded-3xl border border-outline-variant/30 shadow-md space-y-6">
+              <div className="aspect-[16/9] w-full rounded-2xl overflow-hidden shadow-sm relative">
+                <img
+                  src="/images/classroom.jpeg"
+                  alt="IgniteIQ Classroom"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent flex items-end p-3">
+                  <span className="text-xs font-bold text-white">Interactive Classrooms • Derebail</span>
+                </div>
+              </div>
               <h3 className="font-headline font-bold text-xl text-primary">
                 Why Students Thrive Here
               </h3>

@@ -8,13 +8,20 @@ export default function Footer() {
       <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-stack-lg grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
         {/* Brand Info */}
         <div className="space-y-4">
-          <div className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-xl bg-secondary-container text-on-secondary-container flex items-center justify-center font-bold text-xl">
-              IQ
+          <div className="flex items-center gap-3">
+            <img
+              src="/images/ignite_iq_logo.png"
+              alt="IgniteIQ Coaching Centre Logo"
+              className="w-11 h-11 object-contain bg-white/10 p-1 rounded-xl backdrop-blur-xs"
+            />
+            <div className="flex flex-col">
+              <span className="font-headline text-2xl font-extrabold text-white leading-none">
+                {businessData.shortName}
+              </span>
+              <span className="text-[10px] text-secondary-container font-semibold tracking-wider uppercase mt-1">
+                Coaching Centre
+              </span>
             </div>
-            <span className="font-headline text-2xl font-bold text-secondary-container">
-              {businessData.shortName}
-            </span>
           </div>
           <p className="text-sm text-on-primary-container leading-relaxed">
             Student-focused coaching centre in Derebail–Konchady, Mangaluru. Empowering

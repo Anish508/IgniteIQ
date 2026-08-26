@@ -63,6 +63,25 @@ export default function ProgramsPage() {
               </div>
 
               <div className="lg:col-span-4 bg-surface p-6 rounded-2xl border border-outline-variant/20 space-y-4 text-center">
+                <div className="aspect-[16/10] w-full rounded-xl overflow-hidden shadow-xs relative">
+                  <img
+                    src={
+                      idx === 0
+                        ? "/images/classroom.jpeg"
+                        : idx === 1
+                        ? "/images/img5.jpeg"
+                        : idx === 2
+                        ? "/images/img4.jpeg"
+                        : "/images/img2.jpeg"
+                    }
+                    alt={prog.title}
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent flex items-end p-2">
+                    <span className="text-[11px] font-bold text-white">Real Student Batch</span>
+                  </div>
+                </div>
+
                 <div className="space-y-1">
                   <p className="text-xs text-on-surface-variant uppercase font-semibold">
                     Schedule & Availability

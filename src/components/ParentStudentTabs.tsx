@@ -57,9 +57,9 @@ export default function ParentStudentTabs() {
               initial={{ opacity: 0, x: -10 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.3 }}
-              className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center"
+              className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
             >
-              <div className="space-y-6">
+              <div className="lg:col-span-7 space-y-6">
                 <div className="p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 relative">
                   <Quote className="w-8 h-8 text-secondary-container opacity-50 mb-2" />
                   <p className="font-headline font-semibold text-lg text-white italic leading-relaxed">
@@ -69,23 +69,36 @@ export default function ParentStudentTabs() {
                 <p className="text-sm sm:text-base text-on-primary-container leading-relaxed">
                   {businessData.forStudents.text}
                 </p>
+
+                <div className="space-y-3 bg-white/5 p-6 rounded-2xl border border-white/10">
+                  <h4 className="font-headline font-bold text-sm text-secondary-container uppercase tracking-wider mb-4">
+                    What You Gain As An IgniteIQ Student:
+                  </h4>
+                  {[
+                    "Clear conceptual understanding over memorization",
+                    "Confidence to ask doubts without any hesitation",
+                    "Personalized feedback to fix weak areas fast",
+                    "Structured exam strategies for maximum marks",
+                  ].map((item, idx) => (
+                    <div key={idx} className="flex items-center gap-3 text-sm text-white">
+                      <CheckCircle2 className="w-5 h-5 text-secondary-container shrink-0" />
+                      <span>{item}</span>
+                    </div>
+                  ))}
+                </div>
               </div>
 
-              <div className="space-y-3 bg-white/5 p-6 rounded-2xl border border-white/10">
-                <h4 className="font-headline font-bold text-sm text-secondary-container uppercase tracking-wider mb-4">
-                  What You Gain As An IgniteIQ Student:
-                </h4>
-                {[
-                  "Clear conceptual understanding over memorization",
-                  "Confidence to ask doubts without any hesitation",
-                  "Personalized feedback to fix weak areas fast",
-                  "Structured exam strategies for maximum marks",
-                ].map((item, idx) => (
-                  <div key={idx} className="flex items-center gap-3 text-sm text-white">
-                    <CheckCircle2 className="w-5 h-5 text-secondary-container shrink-0" />
-                    <span>{item}</span>
+              <div className="lg:col-span-5">
+                <div className="aspect-[4/3] w-full rounded-2xl overflow-hidden shadow-xl border border-white/20 relative">
+                  <img
+                    src="/images/img2.jpeg"
+                    alt="IgniteIQ Student Learning"
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent flex items-end p-4">
+                    <span className="text-xs font-bold text-white">Individual Guidance & Personal Attention</span>
                   </div>
-                ))}
+                </div>
               </div>
             </motion.div>
           ) : (
@@ -94,27 +107,40 @@ export default function ParentStudentTabs() {
               initial={{ opacity: 0, x: 10 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.3 }}
-              className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center"
+              className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
             >
-              <div className="space-y-4">
+              <div className="lg:col-span-7 space-y-6">
                 <h3 className="font-headline font-bold text-2xl text-white">
                   Partnering in Your Child's Academic Journey
                 </h3>
                 <p className="text-sm sm:text-base text-on-primary-container leading-relaxed">
                   {businessData.forParents.text}
                 </p>
+
+                <div className="space-y-3 bg-white/5 p-6 rounded-2xl border border-white/10">
+                  <h4 className="font-headline font-bold text-sm text-secondary-container uppercase tracking-wider mb-4">
+                    Our Assurance To Parents:
+                  </h4>
+                  {businessData.forParents.points.map((point, idx) => (
+                    <div key={idx} className="flex items-center gap-3 text-sm text-white">
+                      <CheckCircle2 className="w-5 h-5 text-secondary-container shrink-0" />
+                      <span>{point}</span>
+                    </div>
+                  ))}
+                </div>
               </div>
 
-              <div className="space-y-3 bg-white/5 p-6 rounded-2xl border border-white/10">
-                <h4 className="font-headline font-bold text-sm text-secondary-container uppercase tracking-wider mb-4">
-                  Our Assurance To Parents:
-                </h4>
-                {businessData.forParents.points.map((point, idx) => (
-                  <div key={idx} className="flex items-center gap-3 text-sm text-white">
-                    <CheckCircle2 className="w-5 h-5 text-secondary-container shrink-0" />
-                    <span>{point}</span>
+              <div className="lg:col-span-5">
+                <div className="aspect-[4/3] w-full rounded-2xl overflow-hidden shadow-xl border border-white/20 relative">
+                  <img
+                    src="/images/classroom.jpeg"
+                    alt="Safe & Positive Classroom Environment"
+                    className="w-full h-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent flex items-end p-4">
+                    <span className="text-xs font-bold text-white">Disciplined & Positive Atmosphere</span>
                   </div>
-                ))}
+                </div>
               </div>
             </motion.div>
           )}

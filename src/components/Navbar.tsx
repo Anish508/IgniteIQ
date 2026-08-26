@@ -43,15 +43,17 @@ export default function Navbar() {
       >
         <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center h-14">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 rounded-xl bg-primary text-on-primary flex items-center justify-center font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
-              IQ
-            </div>
+          <Link href="/" className="flex items-center gap-2.5 group">
+            <img
+              src="/images/ignite_iq_logo.png"
+              alt="IgniteIQ Coaching Centre Logo"
+              className="w-10 h-10 sm:w-11 sm:h-11 object-contain drop-shadow-sm group-hover:scale-105 transition-transform"
+            />
             <div className="flex flex-col">
-              <span className="font-headline text-2xl font-bold tracking-tight text-primary">
+              <span className="font-headline text-xl sm:text-2xl font-extrabold tracking-tight text-primary leading-none">
                 {businessData.shortName}
               </span>
-              <span className="text-[10px] text-on-surface-variant font-medium tracking-wider uppercase">
+              <span className="text-[10px] text-secondary-container font-bold tracking-wider uppercase mt-0.5">
                 Coaching Centre
               </span>
             </div>
@@ -126,14 +128,21 @@ export default function Navbar() {
                 <Link
                   href="/"
                   onClick={() => setMobileMenuOpen(false)}
-                  className="flex items-center gap-2"
+                  className="flex items-center gap-2.5"
                 >
-                  <div className="w-9 h-9 rounded-lg bg-primary text-on-primary flex items-center justify-center font-bold text-lg">
-                    IQ
+                  <img
+                    src="/images/ignite_iq_logo.png"
+                    alt="IgniteIQ Coaching Centre Logo"
+                    className="w-9 h-9 object-contain drop-shadow-sm"
+                  />
+                  <div className="flex flex-col">
+                    <span className="font-headline text-lg font-extrabold text-primary leading-none">
+                      IgniteIQ
+                    </span>
+                    <span className="text-[9px] text-secondary-container font-bold tracking-wider uppercase mt-0.5">
+                      Coaching Centre
+                    </span>
                   </div>
-                  <span className="font-headline text-xl font-bold text-primary">
-                    IgniteIQ
-                  </span>
                 </Link>
                 <button
                   onClick={() => setMobileMenuOpen(false)}

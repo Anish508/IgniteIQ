@@ -41,7 +41,7 @@ function ContactFormContent() {
     parentName: "",
     phone: "",
     email: "",
-    grade: "High School (Class 8-10)",
+    grade: "Middle School (Class 5 - 7)",
     program: initialProgram || "School Academic Coaching",
     message: "",
   });
@@ -207,10 +207,12 @@ function ContactFormContent() {
                 }
                 className="w-full px-4 py-3 rounded-xl bg-surface border border-outline-variant/40 text-sm focus:outline-none focus:ring-2 focus:ring-primary"
               >
-                <option value="Primary (Class 5-7)">Class 5 - 7</option>
-                <option value="High School (Class 8-10)">Class 8 - 10 (SSLC / CBSE / ICSE)</option>
-                <option value="PUC / Higher Secondary">Class 11 - 12 (PUC / Senior Secondary)</option>
-                <option value="Subject Specific">Subject-Specific Coaching</option>
+                <option value="L.K.G. / U.K.G.">L.K.G. & U.K.G.</option>
+                <option value="Primary School (Class 1 - 4)">Class 1 - 4 (Primary Foundation)</option>
+                <option value="Middle School (Class 5 - 7)">Class 5 - 7 (Middle School)</option>
+                <option value="High School (Class 8 - 10)">Class 8 - 10 (High School / SSLC / CBSE / ICSE)</option>
+                <option value="Pre-University / Board (Class 11 - 12)">Class 11 - 12 (1st & 2nd PUC / State & Central)</option>
+                <option value="Subject Specific">Subject-Focused Coaching</option>
               </select>
             </div>
 
@@ -286,6 +288,17 @@ export default function ContactForm() {
           <div className="lg:col-span-5 space-y-6">
             <div className="bg-primary text-on-primary rounded-3xl p-8 shadow-xl space-y-6 relative overflow-hidden">
               <div className="absolute -top-12 -right-12 w-40 h-40 bg-secondary-container/20 rounded-full blur-xl pointer-events-none" />
+
+              <div className="aspect-[16/9] w-full rounded-2xl overflow-hidden border border-white/20 shadow-inner relative">
+                <img
+                  src="/images/coaching_center.jpeg"
+                  alt="IgniteIQ Coaching Centre Seetharama Complex Exterior"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent flex items-end p-2.5">
+                  <span className="text-xs font-semibold text-white">Seetharama Complex, 1st Floor</span>
+                </div>
+              </div>
 
               <h3 className="font-headline font-bold text-2xl text-white">
                 Contact Information

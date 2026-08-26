@@ -86,23 +86,44 @@ export default function HeroSection() {
           transition={{ duration: 0.5, delay: 0.15 }}
           className="lg:col-span-5 relative"
         >
-          <div className="relative rounded-3xl overflow-hidden shadow-xl border border-outline-variant/20 bg-surface-container-lowest">
-            <div className="relative aspect-[4/3] sm:aspect-[16/11] w-full overflow-hidden">
+          <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-outline-variant/20 bg-surface-container-lowest group">
+            {/* Main Featured Image - Coaching Centre Exterior */}
+            <div className="relative aspect-[4/3] sm:aspect-[16/12] w-full overflow-hidden bg-surface-container">
               <img
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIccm0ywnqBCLztZ7jMsXI0WimKmgk9QiekdlI_2qFB8OatlziRAzRR6H6YY8WKgSie3r45-1I3nnVADYpkx1436o2R17KNmaCnESwPy9AL30qC21uuB2kZWiWvChgyTemLWG83mIRrPM4If36nYlYOSdIqIrW4XX5wahfM4DtiHiRX1uvJ8TDoncu_eSArUBJII8YOqI9HJH8kfjyJc91Kk9q4_Y5ZhUmLYCh1oDclJdAcQv7Shk4"
-                alt="Student studying at IgniteIQ Coaching Centre"
-                className="w-full h-full object-cover object-center"
+                src="/images/coaching_center.jpeg"
+                alt="IgniteIQ Coaching Centre Seetharama Complex Building"
+                className="w-full h-full object-cover object-center group-hover:scale-103 transition-transform duration-500"
               />
+              <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-75" />
+              
+              {/* Clean Location Tag */}
+              <div className="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md px-3.5 py-1.5 rounded-xl border border-outline-variant/30 shadow-sm flex items-center gap-2">
+                <MapPin className="w-4 h-4 text-secondary-container" />
+                <span className="text-xs font-bold text-primary">Seetharama Complex, Derebail–Konchady</span>
+              </div>
+
+              {/* Inset Classroom Preview Box */}
+              <div className="absolute bottom-4 right-4 w-32 h-22 rounded-xl overflow-hidden border-2 border-white shadow-xl bg-surface-container hover:scale-105 transition-transform cursor-pointer hidden sm:block">
+                <img
+                  src="/images/classroom.jpeg"
+                  alt="IgniteIQ Classroom Interior"
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-black/40 flex items-end p-1.5">
+                  <span className="text-[10px] font-bold text-white leading-tight">Classroom Facility</span>
+                </div>
+              </div>
             </div>
 
-            <div className="p-4 text-primary space-y-2 bg-surface-container-low border-t border-outline-variant/20">
+            {/* Bottom info bar */}
+            <div className="p-4 text-primary bg-surface-container-low border-t border-outline-variant/20 space-y-2">
               <div className="flex items-center justify-between text-xs font-semibold">
                 <div className="flex items-center gap-1.5 text-primary">
-                  <MapPin className="w-4 h-4 text-secondary" />
-                  <span>Derebail–Konchady, Mangaluru</span>
+                  <span className="w-2 h-2 rounded-full bg-emerald-500" />
+                  <span>Admissions Open: L.K.G. to 12th Grade</span>
                 </div>
                 <div className="flex items-center gap-1.5 text-primary">
-                  <Clock className="w-4 h-4 text-secondary" />
+                  <Clock className="w-4 h-4 text-secondary-container" />
                   <span>Opens at {businessData.contact.openingTime}</span>
                 </div>
               </div>

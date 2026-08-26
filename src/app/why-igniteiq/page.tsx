@@ -1,6 +1,7 @@
 import { Metadata } from "next";
 import Link from "next/link";
 import BentoGrid from "@/components/BentoGrid";
+import ClassroomGallery from "@/components/ClassroomGallery";
 import TeachingProcess from "@/components/TeachingProcess";
 import { ArrowRight } from "lucide-react";
 
@@ -25,6 +26,7 @@ export default function WhyIgniteIQPage() {
       </section>
 
       <BentoGrid />
+      <ClassroomGallery />
       <TeachingProcess />
 
       <section className="py-12 bg-surface text-center">
