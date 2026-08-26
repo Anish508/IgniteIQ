@@ -101,4 +101,4 @@ and accessible.
 Centre Opens at 2:30 PM  Multiple weekday batches available  Weekend batches available  Convenient timings for different school schedules  Flexible options to suit students&#39; routinesWeekday or weekend — there&#39;s a learning slot for you!Start Your Learning Journey TodayThe right guidance can make a difference.Join IgniteIQ Coaching Centre, Derebail–Konchady and take the next step towards stronger concepts, greater confidence, better learning habits, and improved academic performance.Learn Better. Perform Better. Grow Better.��
 Location: Seetharama Complex, 1 st floor, Derebail–Konchady, Mangaluru��
 Contact: 8310374609��
-Email: igniteiqderebail@gmail.com
+Email: igniteiq.in@gmail.com

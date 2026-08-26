@@ -7,11 +7,12 @@ export const businessData = {
     address: "Seetharama Complex, 1st floor, Derebail–Konchady",
     city: "Mangaluru",
     fullAddress: "Seetharama Complex, 1st floor, Derebail–Konchady, Mangaluru",
+    mapUrl: "https://www.google.com/maps/place/12%C2%B054'24.6%22N+74%C2%B050'54.4%22E/@12.9068102,74.8484286,3a,75y,106.21h,90.4t/data=!3m7!1e1!3m5!1sK1OmznP0t1v18cAe0KYkKA!2e0!6shttps:%2F%2Fstreetviewpixels-pa.googleapis.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-0.39631379188062965%26panoid%3DK1OmznP0t1v18cAe0KYkKA%26yaw%3D106.21120935964449!7i16384!8i8192!4m4!3m3!8m2!3d12.9068283!4d74.84845?hl=en&entry=ttu&g_ep=EgoyMDI2MDgyMy4wIKXMDSoASAFQAw%3D%3D",
   },
   contact: {
     phone: "8310374609",
     phoneDisplay: "+91 83103 74609",
-    email: "igniteiqderebail@gmail.com",
+    email: "igniteiq.in@gmail.com",
     openingTime: "2:30 PM",
     timingNote: "Multiple weekday & weekend batches available for all school schedules.",
   },

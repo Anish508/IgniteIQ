@@ -176,7 +176,14 @@ export default function Navbar() {
             <div className="pt-6 border-t border-outline-variant/30 space-y-3">
               <div className="text-xs text-on-surface-variant space-y-1">
                 <p className="font-semibold text-primary">Location:</p>
-                <p>{businessData.location.fullAddress}</p>
+                <a
+                  href={businessData.location.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary hover:underline block font-medium"
+                >
+                  {businessData.location.fullAddress} ↗
+                </a>
               </div>
               <Link
                 href="/contact"

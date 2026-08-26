@@ -96,11 +96,19 @@ export default function HeroSection() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-75" />
               
-              {/* Clean Location Tag */}
-              <div className="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md px-3.5 py-1.5 rounded-xl border border-outline-variant/30 shadow-sm flex items-center gap-2">
-                <MapPin className="w-4 h-4 text-secondary-container" />
-                <span className="text-xs font-bold text-primary">Seetharama Complex, Derebail–Konchady</span>
-              </div>
+              {/* Clean Location Link */}
+              <a
+                href={businessData.location.mapUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="absolute top-4 left-4 bg-surface-container-lowest/95 backdrop-blur-md px-3.5 py-1.5 rounded-xl border border-outline-variant/30 shadow-sm flex items-center gap-2 hover:bg-white hover:shadow-md transition-all group/loc cursor-pointer"
+                title="Open location on Google Maps"
+              >
+                <MapPin className="w-4 h-4 text-secondary-container group-hover/loc:scale-110 transition-transform" />
+                <span className="text-xs font-bold text-primary underline underline-offset-2 decoration-secondary-container/50 group-hover/loc:decoration-secondary-container">
+                  Seetharama Complex, Derebail–Konchady
+                </span>
+              </a>
 
               {/* Inset Classroom Preview Box */}
               <div className="absolute bottom-4 right-4 w-32 h-22 rounded-xl overflow-hidden border-2 border-white shadow-xl bg-surface-container hover:scale-105 transition-transform cursor-pointer hidden sm:block">

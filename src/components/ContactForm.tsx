@@ -316,10 +316,28 @@ export default function ContactForm() {
                     <h5 className="font-semibold text-xs text-secondary-container uppercase tracking-wider">
                       Center Address
                     </h5>
-                    <p className="text-sm text-white font-medium">
-                      {businessData.location.fullAddress}
-                    </p>
+                    <a
+                      href={businessData.location.mapUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm text-white font-medium hover:underline flex items-center gap-1 mt-0.5 group/map"
+                    >
+                      <span>{businessData.location.fullAddress}</span>
+                      <span className="text-secondary-container text-xs group-hover/map:translate-x-0.5 transition-transform">↗</span>
+                    </a>
                   </div>
+                </div>
+
+                <div className="pt-1">
+                  <a
+                    href={businessData.location.mapUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-full inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-semibold text-xs py-2.5 px-4 rounded-xl border border-white/20 transition-all shadow-xs"
+                  >
+                    <MapPin className="w-4 h-4 text-secondary-container" />
+                    <span>Open Location on Google Maps</span>
+                  </a>
                 </div>
 
                 <div className="flex items-center gap-4">

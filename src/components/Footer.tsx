@@ -107,7 +107,15 @@ export default function Footer() {
           <ul className="space-y-3 text-sm text-on-primary-container">
             <li className="flex items-start gap-2.5">
               <MapPin className="w-4 h-4 text-secondary-container shrink-0 mt-0.5" />
-              <span>{businessData.location.fullAddress}</span>
+              <a
+                href={businessData.location.mapUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-on-primary hover:underline transition-colors"
+                title="View on Google Maps"
+              >
+                {businessData.location.fullAddress} <span className="text-secondary-container text-xs">↗</span>
+              </a>
             </li>
             <li className="flex items-center gap-2.5">
               <Phone className="w-4 h-4 text-secondary-container shrink-0" />

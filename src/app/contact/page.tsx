@@ -4,7 +4,7 @@ import TimingsBadge from "@/components/TimingsBadge";
 
 export const metadata: Metadata = {
   title: "Contact Us & Location | IgniteIQ Derebail–Konchady",
-  description: "Contact IgniteIQ Coaching Centre in Derebail–Konchady, Mangaluru. Phone: 8310374609, Email: igniteiqderebail@gmail.com. Seetharama Complex 1st floor.",
+  description: "Contact IgniteIQ Coaching Centre in Derebail–Konchady, Mangaluru. Phone: 8310374609, Email: igniteiq.in@gmail.com. Seetharama Complex 1st floor.",
 };
 
 export default function ContactPage() {

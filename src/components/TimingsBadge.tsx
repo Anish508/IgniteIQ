@@ -43,22 +43,29 @@ export default function TimingsBadge() {
           </div>
 
           {/* Location Block */}
-          <div className="flex items-start gap-4">
-            <div className="w-12 h-12 rounded-2xl bg-tertiary-fixed text-tertiary flex items-center justify-center shrink-0 shadow-sm">
-              <MapPin className="w-6 h-6" />
+          <a
+            href={businessData.location.mapUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-start gap-4 p-2 rounded-2xl hover:bg-surface-container-lowest transition-colors group cursor-pointer"
+            title="Open location on Google Maps"
+          >
+            <div className="w-12 h-12 rounded-2xl bg-tertiary-fixed text-tertiary flex items-center justify-center shrink-0 shadow-sm group-hover:scale-105 transition-transform">
+              <MapPin className="w-6 h-6 text-secondary-container" />
             </div>
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-tertiary">
-                Convenient Location
+              <span className="text-xs font-bold uppercase tracking-wider text-secondary flex items-center gap-1">
+                <span>Convenient Location</span>
+                <span className="text-[10px] font-normal underline">Google Maps ↗</span>
               </span>
-              <h4 className="font-headline font-semibold text-sm text-primary">
+              <h4 className="font-headline font-semibold text-sm text-primary group-hover:text-secondary-container transition-colors">
                 Derebail–Konchady, Mangaluru
               </h4>
-              <p className="text-xs text-on-surface-variant mt-0.5">
+              <p className="text-xs text-on-surface-variant mt-0.5 underline decoration-dotted">
                 Seetharama Complex, 1st floor
               </p>
             </div>
-          </div>
+          </a>
         </div>
       </div>
     </section>
