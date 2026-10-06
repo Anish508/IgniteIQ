@@ -1,11 +1,20 @@
 import { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { Target, Eye, Award, CheckCircle2, ArrowRight } from "lucide-react";
 import { businessData } from "@/lib/businessData";
 
 export const metadata: Metadata = {
-  title: "About Us | IgniteIQ Coaching Centre",
-  description: "Learn about IgniteIQ Coaching Centre in Derebail–Konchady, Mangaluru. Our vision, mission, teaching philosophy, and student-first approach.",
+  title: "About Our Centre & Teaching Philosophy",
+  description: "Learn about IgniteIQ Coaching Centre in Derebail–Konchady, Mangaluru. Discover our student-first philosophy, small-batch approach, and experienced faculty.",
+  alternates: {
+    canonical: "https://igniteiq.in/about",
+  },
+  openGraph: {
+    title: "About Our Centre & Teaching Philosophy | IgniteIQ",
+    description: "Quality academic guidance, concept clarity, and individualized support in Derebail–Konchady, Mangaluru.",
+    url: "https://igniteiq.in/about",
+  },
 };
 
 export default function AboutPage() {
@@ -45,9 +54,11 @@ export default function AboutPage() {
 
             <div className="bg-surface-container-lowest p-8 rounded-3xl border border-outline-variant/30 shadow-md space-y-6">
               <div className="aspect-[16/9] w-full rounded-2xl overflow-hidden shadow-sm relative">
-                <img
+                <Image
                   src="/images/classroom.jpeg"
-                  alt="IgniteIQ Classroom"
+                  alt="IgniteIQ interactive classroom learning environment in Derebail–Konchady Mangaluru"
+                  width={640}
+                  height={360}
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent flex items-end p-3">

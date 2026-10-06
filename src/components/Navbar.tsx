@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { Menu, X, PhoneCall, Send } from "lucide-react";
 import { businessData } from "@/lib/businessData";
@@ -44,9 +45,12 @@ export default function Navbar() {
         <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop flex justify-between items-center h-14">
           {/* Logo */}
           <Link href="/" className="flex items-center gap-2.5 group">
-            <img
+            <Image
               src="/images/ignite_iq_logo.png"
               alt="IgniteIQ Coaching Centre Logo"
+              width={44}
+              height={44}
+              priority
               className="w-10 h-10 sm:w-11 sm:h-11 object-contain drop-shadow-sm group-hover:scale-105 transition-transform"
             />
             <div className="flex flex-col">
@@ -102,6 +106,7 @@ export default function Navbar() {
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="lg:hidden text-primary p-2 rounded-lg hover:bg-surface-container-high focus:outline-none"
             aria-label="Toggle Navigation Menu"
+            aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? (
               <X className="w-6 h-6" />
@@ -130,9 +135,11 @@ export default function Navbar() {
                   onClick={() => setMobileMenuOpen(false)}
                   className="flex items-center gap-2.5"
                 >
-                  <img
+                  <Image
                     src="/images/ignite_iq_logo.png"
                     alt="IgniteIQ Coaching Centre Logo"
+                    width={36}
+                    height={36}
                     className="w-9 h-9 object-contain drop-shadow-sm"
                   />
                   <div className="flex flex-col">
@@ -147,6 +154,7 @@ export default function Navbar() {
                 <button
                   onClick={() => setMobileMenuOpen(false)}
                   className="text-on-surface-variant p-2 rounded-lg hover:bg-surface-container-high"
+                  aria-label="Close mobile navigation menu"
                 >
                   <X className="w-5 h-5" />
                 </button>

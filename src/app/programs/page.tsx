@@ -1,11 +1,20 @@
 import { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { CheckCircle2, ArrowRight, BookOpen, Clock, ShieldCheck } from "lucide-react";
 import { businessData } from "@/lib/businessData";
 
 export const metadata: Metadata = {
-  title: "Coaching Programs | School & Board Preparation | IgniteIQ",
+  title: "School Academic Coaching & Board Exam Preparation",
   description: "Explore Coaching Programs at IgniteIQ Mangaluru: School Academic Coaching, Board Exam Preparation, Subject-Focused Coaching, and Foundation Courses.",
+  alternates: {
+    canonical: "https://igniteiq.in/programs",
+  },
+  openGraph: {
+    title: "Coaching Programs | IgniteIQ Coaching Centre",
+    description: "School Academic Coaching, Class 10 Board Exam Prep, and Foundation batches in Mangaluru.",
+    url: "https://igniteiq.in/programs",
+  },
 };
 
 export default function ProgramsPage() {
@@ -64,7 +73,7 @@ export default function ProgramsPage() {
 
               <div className="lg:col-span-4 bg-surface p-6 rounded-2xl border border-outline-variant/20 space-y-4 text-center">
                 <div className="aspect-[16/10] w-full rounded-xl overflow-hidden shadow-xs relative">
-                  <img
+                  <Image
                     src={
                       idx === 0
                         ? "/images/classroom.jpeg"
@@ -74,7 +83,9 @@ export default function ProgramsPage() {
                         ? "/images/img4.jpeg"
                         : "/images/img2.jpeg"
                     }
-                    alt={prog.title}
+                    alt={`${prog.title} study sessions at IgniteIQ Coaching Centre Mangaluru`}
+                    width={480}
+                    height={300}
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/60 to-transparent flex items-end p-2">

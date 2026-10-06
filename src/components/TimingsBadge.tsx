@@ -5,6 +5,7 @@ export default function TimingsBadge() {
   return (
     <section className="py-stack-md bg-surface-container-lowest border-y border-outline-variant/20">
       <div className="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+        <h2 className="sr-only">Centre Operating Hours, Schedule and Location</h2>
         <div className="bg-gradient-to-r from-surface-container-low via-surface to-surface-container-low p-6 sm:p-8 rounded-3xl border border-outline-variant/30 grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
           {/* Timings Block */}
           <div className="flex items-start gap-4">
@@ -15,9 +16,9 @@ export default function TimingsBadge() {
               <span className="text-xs font-bold uppercase tracking-wider text-secondary">
                 Centre Operating Hours
               </span>
-              <h4 className="font-headline font-bold text-xl text-primary">
+              <h3 className="font-headline font-bold text-xl text-primary">
                 Opens at {businessData.timings.opens}
-              </h4>
+              </h3>
               <p className="text-xs text-on-surface-variant mt-0.5">
                 {businessData.timings.tagline}
               </p>
@@ -33,9 +34,9 @@ export default function TimingsBadge() {
               <span className="text-xs font-bold uppercase tracking-wider text-primary">
                 Batch Flexibility
               </span>
-              <h4 className="font-headline font-semibold text-sm text-primary">
+              <h3 className="font-headline font-semibold text-sm text-primary">
                 Weekday & Weekend Slots
-              </h4>
+              </h3>
               <p className="text-xs text-on-surface-variant mt-0.5">
                 {businessData.timings.weekday}
               </p>
@@ -58,9 +59,9 @@ export default function TimingsBadge() {
                 <span>Convenient Location</span>
                 <span className="text-[10px] font-normal underline">Google Maps ↗</span>
               </span>
-              <h4 className="font-headline font-semibold text-sm text-primary group-hover:text-secondary-container transition-colors">
+              <h3 className="font-headline font-semibold text-sm text-primary group-hover:text-secondary-container transition-colors">
                 Derebail–Konchady, Mangaluru
-              </h4>
+              </h3>
               <p className="text-xs text-on-surface-variant mt-0.5 underline decoration-dotted">
                 Seetharama Complex, 1st floor
               </p>

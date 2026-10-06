@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { motion, AnimatePresence } from "framer-motion";
 import { Maximize2, X, MapPin, Building2, Users, BookOpen } from "lucide-react";
 
@@ -142,9 +143,12 @@ export default function ClassroomGallery() {
               className="bg-surface rounded-2xl overflow-hidden border border-outline-variant/30 shadow-xs hover:shadow-lg transition-all duration-300 group cursor-pointer flex flex-col justify-between"
             >
               <div className="relative aspect-[4/3] w-full overflow-hidden bg-surface-container">
-                <img
+                <Image
                   src={photo.src}
-                  alt={photo.title}
+                  alt={`${photo.title} at IgniteIQ Coaching Centre, Mangaluru`}
+                  width={400}
+                  height={300}
+                  loading="lazy"
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent opacity-80" />
@@ -202,9 +206,11 @@ export default function ClassroomGallery() {
               </button>
 
               <div className="relative aspect-[16/10] sm:aspect-[16/9] w-full bg-black">
-                <img
+                <Image
                   src={selectedPhoto.src}
-                  alt={selectedPhoto.title}
+                  alt={`${selectedPhoto.title} - IgniteIQ Coaching Centre`}
+                  width={1000}
+                  height={625}
                   className="w-full h-full object-contain"
                 />
               </div>

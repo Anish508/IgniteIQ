@@ -3,8 +3,16 @@ import ContactForm from "@/components/ContactForm";
 import TimingsBadge from "@/components/TimingsBadge";
 
 export const metadata: Metadata = {
-  title: "Contact Us & Location | IgniteIQ Derebail–Konchady",
-  description: "Contact IgniteIQ Coaching Centre in Derebail–Konchady, Mangaluru. Phone: 8310374609, Email: igniteiq.in@gmail.com. Seetharama Complex 1st floor.",
+  title: "Contact & Admissions | Derebail–Konchady Centre",
+  description: "Contact IgniteIQ Coaching Centre in Derebail–Konchady, Mangaluru. Call: +91 83103 74609, Email: igniteiq.in@gmail.com. Located at Seetharama Complex, 1st floor.",
+  alternates: {
+    canonical: "https://igniteiq.in/contact",
+  },
+  openGraph: {
+    title: "Contact & Admissions | IgniteIQ Coaching Centre",
+    description: "Connect with our admissions desk or visit our centre at Seetharama Complex, Derebail–Konchady, Mangaluru.",
+    url: "https://igniteiq.in/contact",
+  },
 };
 
 export default function ContactPage() {

@@ -6,8 +6,16 @@ import TeachingProcess from "@/components/TeachingProcess";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Why Choose IgniteIQ | Core Advantages & Features",
-  description: "Discover why IgniteIQ Coaching Centre in Derebail–Konchady is the preferred choice for students and parents in Mangaluru.",
+  title: "Why Choose IgniteIQ | Concept-Based Learning",
+  description: "Discover why IgniteIQ Coaching Centre in Derebail–Konchady is the preferred choice for students and parents in Mangaluru. Small batches, personal attention, and concept clarity.",
+  alternates: {
+    canonical: "https://igniteiq.in/why-igniteiq",
+  },
+  openGraph: {
+    title: "Why Choose IgniteIQ | Academic Guidance in Mangaluru",
+    description: "Small batches, concept-based coaching, and dedicated faculty in Derebail–Konchady.",
+    url: "https://igniteiq.in/why-igniteiq",
+  },
 };
 
 export default function WhyIgniteIQPage() {

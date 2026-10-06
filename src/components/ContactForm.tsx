@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, Suspense } from "react";
+import Image from "next/image";
 import { useSearchParams } from "next/navigation";
 import { Phone, Mail, MapPin, Clock, Send, CheckCircle2, AlertCircle } from "lucide-react";
 import { businessData } from "@/lib/businessData";
@@ -131,10 +132,11 @@ function ContactFormContent() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-primary mb-1.5">
+              <label htmlFor="studentName" className="block text-xs font-semibold text-primary mb-1.5">
                 Student Name *
               </label>
               <input
+                id="studentName"
                 type="text"
                 required
                 placeholder="e.g. Rahul Sharma"
@@ -147,10 +149,11 @@ function ContactFormContent() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-primary mb-1.5">
+              <label htmlFor="parentName" className="block text-xs font-semibold text-primary mb-1.5">
                 Parent Name
               </label>
               <input
+                id="parentName"
                 type="text"
                 placeholder="e.g. Suresh Sharma"
                 value={formData.parentName}
@@ -164,10 +167,11 @@ function ContactFormContent() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-primary mb-1.5">
+              <label htmlFor="phone" className="block text-xs font-semibold text-primary mb-1.5">
                 Phone Number *
               </label>
               <input
+                id="phone"
                 type="tel"
                 required
                 placeholder="e.g. 8310374609"
@@ -180,10 +184,11 @@ function ContactFormContent() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-primary mb-1.5">
+              <label htmlFor="email" className="block text-xs font-semibold text-primary mb-1.5">
                 Email Address
               </label>
               <input
+                id="email"
                 type="email"
                 placeholder="e.g. name@example.com"
                 value={formData.email}
@@ -197,10 +202,11 @@ function ContactFormContent() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div>
-              <label className="block text-xs font-semibold text-primary mb-1.5">
+              <label htmlFor="grade" className="block text-xs font-semibold text-primary mb-1.5">
                 Current Grade / Standard
               </label>
               <select
+                id="grade"
                 value={formData.grade}
                 onChange={(e) =>
                   setFormData({ ...formData, grade: e.target.value })
@@ -217,10 +223,11 @@ function ContactFormContent() {
             </div>
 
             <div>
-              <label className="block text-xs font-semibold text-primary mb-1.5">
+              <label htmlFor="program" className="block text-xs font-semibold text-primary mb-1.5">
                 Program Interested In
               </label>
               <select
+                id="program"
                 value={formData.program}
                 onChange={(e) =>
                   setFormData({ ...formData, program: e.target.value })
@@ -236,10 +243,11 @@ function ContactFormContent() {
           </div>
 
           <div>
-            <label className="block text-xs font-semibold text-primary mb-1.5">
+            <label htmlFor="message" className="block text-xs font-semibold text-primary mb-1.5">
               Your Question or Batch Preference
             </label>
             <textarea
+              id="message"
               rows={3}
               placeholder="Tell us about any specific subject difficulties or preferred batch timings..."
               value={formData.message}
@@ -290,9 +298,11 @@ export default function ContactForm() {
               <div className="absolute -top-12 -right-12 w-40 h-40 bg-secondary-container/20 rounded-full blur-xl pointer-events-none" />
 
               <div className="aspect-[16/9] w-full rounded-2xl overflow-hidden border border-white/20 shadow-inner relative">
-                <img
+                <Image
                   src="/images/coaching_center.jpeg"
-                  alt="IgniteIQ Coaching Centre Seetharama Complex Exterior"
+                  alt="IgniteIQ Coaching Centre Seetharama Complex Exterior in Mangaluru"
+                  width={500}
+                  height={280}
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent flex items-end p-2.5">
@@ -313,9 +323,9 @@ export default function ContactForm() {
                     <MapPin className="w-5 h-5" />
                   </div>
                   <div>
-                    <h5 className="font-semibold text-xs text-secondary-container uppercase tracking-wider">
+                    <h4 className="font-semibold text-xs text-secondary-container uppercase tracking-wider">
                       Center Address
-                    </h5>
+                    </h4>
                     <a
                       href={businessData.location.mapUrl}
                       target="_blank"
@@ -345,9 +355,9 @@ export default function ContactForm() {
                     <Phone className="w-5 h-5" />
                   </div>
                   <div>
-                    <h5 className="font-semibold text-xs text-secondary-container uppercase tracking-wider">
+                    <h4 className="font-semibold text-xs text-secondary-container uppercase tracking-wider">
                       Phone Number
-                    </h5>
+                    </h4>
                     <a
                       href={`tel:${businessData.contact.phone}`}
                       className="text-sm text-white font-semibold hover:underline"
@@ -362,9 +372,9 @@ export default function ContactForm() {
                     <Mail className="w-5 h-5" />
                   </div>
                   <div>
-                    <h5 className="font-semibold text-xs text-secondary-container uppercase tracking-wider">
+                    <h4 className="font-semibold text-xs text-secondary-container uppercase tracking-wider">
                       Email Address
-                    </h5>
+                    </h4>
                     <a
                       href={`mailto:${businessData.contact.email}`}
                       className="text-sm text-white font-semibold hover:underline"
@@ -379,9 +389,9 @@ export default function ContactForm() {
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <h5 className="font-semibold text-xs text-secondary-container uppercase tracking-wider">
+                    <h4 className="font-semibold text-xs text-secondary-container uppercase tracking-wider">
                       Center Schedule
-                    </h5>
+                    </h4>
                     <p className="text-sm text-white font-medium">
                       Opens at {businessData.contact.openingTime} Daily
                     </p>

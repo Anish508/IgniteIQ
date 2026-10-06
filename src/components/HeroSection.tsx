@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import {
   Brain,
@@ -89,9 +90,12 @@ export default function HeroSection() {
           <div className="relative rounded-3xl overflow-hidden shadow-2xl border border-outline-variant/20 bg-surface-container-lowest group">
             {/* Main Featured Image - Coaching Centre Exterior */}
             <div className="relative aspect-[4/3] sm:aspect-[16/12] w-full overflow-hidden bg-surface-container">
-              <img
+              <Image
                 src="/images/coaching_center.jpeg"
-                alt="IgniteIQ Coaching Centre Seetharama Complex Building"
+                alt="IgniteIQ Coaching Centre at Seetharama Complex, Derebail–Konchady, Mangaluru"
+                width={700}
+                height={525}
+                priority
                 className="w-full h-full object-cover object-center group-hover:scale-103 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/80 via-transparent to-transparent opacity-75" />
@@ -112,9 +116,11 @@ export default function HeroSection() {
 
               {/* Inset Classroom Preview Box */}
               <div className="absolute bottom-4 right-4 w-32 h-22 rounded-xl overflow-hidden border-2 border-white shadow-xl bg-surface-container hover:scale-105 transition-transform cursor-pointer hidden sm:block">
-                <img
+                <Image
                   src="/images/classroom.jpeg"
-                  alt="IgniteIQ Classroom Interior"
+                  alt="IgniteIQ Classroom Interior in Derebail Mangaluru"
+                  width={160}
+                  height={110}
                   className="w-full h-full object-cover"
                 />
                 <div className="absolute inset-0 bg-black/40 flex items-end p-1.5">

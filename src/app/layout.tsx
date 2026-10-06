@@ -3,6 +3,7 @@ import { Montserrat, Inter } from "next/font/google";
 import "@/styles/globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import WhatsAppButton from "@/components/WhatsAppButton";
 import JSONLD from "@/components/JSONLD";
 import { businessData } from "@/lib/businessData";
 
@@ -40,6 +41,9 @@ export const metadata: Metadata = {
     apple: "/images/ignite_iq_logo.png",
   },
   metadataBase: new URL("https://igniteiq.in"),
+  alternates: {
+    canonical: "https://igniteiq.in",
+  },
   openGraph: {
     title: `${businessData.name} - Unlock Your Potential`,
     description: businessData.about.summary,
@@ -47,6 +51,20 @@ export const metadata: Metadata = {
     siteName: businessData.name,
     locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "/images/coaching_center.jpeg",
+        width: 1200,
+        height: 630,
+        alt: "IgniteIQ Coaching Centre - Seetharama Complex, Derebail–Konchady, Mangaluru",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `${businessData.name} | Derebail–Konchady, Mangaluru`,
+    description: businessData.about.summary,
+    images: ["/images/coaching_center.jpeg"],
   },
   robots: {
     index: true,
@@ -54,6 +72,9 @@ export const metadata: Metadata = {
     googleBot: {
       index: true,
       follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
     },
   },
 };
@@ -72,6 +93,7 @@ export default function RootLayout({
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
+        <WhatsAppButton />
       </body>
     </html>
   );

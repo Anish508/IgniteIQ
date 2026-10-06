@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { MapPin, Phone, Mail, Clock, ShieldCheck, Heart } from "lucide-react";
 import { businessData } from "@/lib/businessData";
 
@@ -9,9 +10,11 @@ export default function Footer() {
         {/* Brand Info */}
         <div className="space-y-4">
           <div className="flex items-center gap-3">
-            <img
+            <Image
               src="/images/ignite_iq_logo.png"
               alt="IgniteIQ Coaching Centre Logo"
+              width={44}
+              height={44}
               className="w-11 h-11 object-contain bg-white/10 p-1 rounded-xl backdrop-blur-xs"
             />
             <div className="flex flex-col">
@@ -35,9 +38,9 @@ export default function Footer() {
 
         {/* Quick Links */}
         <div>
-          <h4 className="font-headline font-semibold text-base mb-4 text-on-primary">
+          <h3 className="font-headline font-semibold text-base mb-4 text-on-primary">
             Quick Navigation
-          </h4>
+          </h3>
           <ul className="space-y-2.5 text-sm text-on-primary-container">
             <li>
               <Link href="/" className="hover:text-on-primary transition-colors">
@@ -81,9 +84,9 @@ export default function Footer() {
 
         {/* Academic Programs */}
         <div>
-          <h4 className="font-headline font-semibold text-base mb-4 text-on-primary">
+          <h3 className="font-headline font-semibold text-base mb-4 text-on-primary">
             Academic Courses
-          </h4>
+          </h3>
           <ul className="space-y-2.5 text-sm text-on-primary-container">
             {businessData.programs.map((prog) => (
               <li key={prog.id}>
@@ -101,9 +104,9 @@ export default function Footer() {
 
         {/* Contact Info */}
         <div>
-          <h4 className="font-headline font-semibold text-base mb-4 text-on-primary">
+          <h3 className="font-headline font-semibold text-base mb-4 text-on-primary">
             Contact Information
-          </h4>
+          </h3>
           <ul className="space-y-3 text-sm text-on-primary-container">
             <li className="flex items-start gap-2.5">
               <MapPin className="w-4 h-4 text-secondary-container shrink-0 mt-0.5" />

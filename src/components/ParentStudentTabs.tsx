@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { GraduationCap, HeartHandshake, CheckCircle2, Quote } from "lucide-react";
 import { businessData } from "@/lib/businessData";
@@ -60,6 +61,9 @@ export default function ParentStudentTabs() {
               className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center"
             >
               <div className="lg:col-span-7 space-y-6">
+                <h3 className="font-headline font-bold text-2xl text-white">
+                  Empowering Students To Reach Their Full Potential
+                </h3>
                 <div className="p-6 rounded-2xl bg-white/10 backdrop-blur-md border border-white/15 relative">
                   <Quote className="w-8 h-8 text-secondary-container opacity-50 mb-2" />
                   <p className="font-headline font-semibold text-lg text-white italic leading-relaxed">
@@ -90,9 +94,11 @@ export default function ParentStudentTabs() {
 
               <div className="lg:col-span-5">
                 <div className="aspect-[4/3] w-full rounded-2xl overflow-hidden shadow-xl border border-white/20 relative">
-                  <img
+                  <Image
                     src="/images/img2.jpeg"
-                    alt="IgniteIQ Student Learning"
+                    alt="IgniteIQ student receiving personalized guidance in Mangaluru"
+                    width={500}
+                    height={375}
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent flex items-end p-4">
@@ -132,9 +138,11 @@ export default function ParentStudentTabs() {
 
               <div className="lg:col-span-5">
                 <div className="aspect-[4/3] w-full rounded-2xl overflow-hidden shadow-xl border border-white/20 relative">
-                  <img
+                  <Image
                     src="/images/classroom.jpeg"
-                    alt="Safe & Positive Classroom Environment"
+                    alt="Disciplined and comfortable classroom environment at IgniteIQ Derebail"
+                    width={500}
+                    height={375}
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-primary/70 via-transparent to-transparent flex items-end p-4">
